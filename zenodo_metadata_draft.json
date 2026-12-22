@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "title": "Euclid DR1 Deep Survey Faint Strong-Lens Search (Non-Gaia, Non-ECLIPSE, Non-Q1): Four Uncataloged Spectroscopy-Pending Candidates and 48-Control Noise-Calibrated Benchmark",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-22",
+    "creators": [
+      {
+        "name": "Singh, Karan",
+        "affiliation": "Independent Researcher (@krn17, X: @kagniea)",
+        "orcid": "0009-0001-9422-5934"
+      }
+    ],
+    "description": "<p>Reproducible data tables, MAGZERO-calibrated 4-band proof plates, 48-control noise-calibrated modeling benchmark, complete 29-object rejection ledger, and offline verification script for a pure Euclid DR1 Deep Survey (dr1.mer_catalogue_deep_survey, 1,343 multi-visit tiles across EDF-N, EDF-S, and EDF-F) strong-lens search fainter than Gaia DR4 (VIS = 20.5 to 24.5).</p><p>Both ECLIPSE (arXiv:2611.15883, 26,662 lenses) and arXiv:2612.10219 (4,432 faint Wide candidates) explicitly excluded the multi-visit stacked Euclid Deep Survey. Filtering 51.8M Deep Survey sources (2,523,928 non-Gaia red deflectors) against a 38,474-entry lens exclusion wall (&gt;15&quot;) and live Gaia DR4 checks (0 sources &lt;10&quot;) yields four uncataloged, spectroscopy-pending faint candidates (zero Grade-A lenses claimed): W2_B2_0765 (J034915-492312, Grade B/C binary z~0.87 elliptical group + z=2.10 blue arc after 99.82% simultaneous D1+D2 subtraction), W2_B1_0031 (J041027-484459, Grade C anomalous twin-knot AGN-color host with severe mass tension), W2_B2_0800 (J181737+654544, Grade C neighbor-masked single arc), and W2_B1_0040 (J042112-460525, Grade C uncataloged z_NISP=1.053 cluster core), while honestly rejecting 29 of 33 audited finalists including foreground projection W2_B1_0019 and 5 NISP zero-pixel detector-gap artifacts.</p><p>Author: Karan Singh (@krn17, X: @kagniea), assisted by Gemini (Helium and Neon). All four retained systems require 4 to 8 m optical/NIR or JWST spectroscopy.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "Euclid DR1",
+      "Euclid Deep Survey",
+      "Strong gravitational lensing",
+      "Galaxy groups",
+      "Astronomical surveys",
+      "Open data"
+    ],
+    "notes": "SIMBAD mirrors were UNAVAILABLE during archive vetting; four of eight parsed 2025-2026 Euclid arXiv papers yielded zero extracted HTML coordinates. All four retained systems are spectroscopy-pending candidates (zero Grade-A lenses claimed from imaging alone).",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/krn17/euclid-dr1-deep-survey-faint-lenses",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ]
+  }
+}

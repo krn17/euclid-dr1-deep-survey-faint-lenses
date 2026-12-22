@@ -1,0 +1,30 @@
+set,cid,field,ra_deg,dec_deg,category,detail
+top20,W2_B1_0015,EDF-N,264.223321,65.297594,FOREGROUND_PROJECTION_AND_DISK_NULL,Bimodal photo-z places blue object in front of red galaxy; unlensed disk beats SIE (dBIC=-50742.8).
+top20,W2_B2_0786,EDF-S,61.650527,-47.437352,FOREGROUND_PROJECTION_AND_DISK_NULL,Bimodal photo-z places blue object in front of red galaxy; unlensed disk beats SIE (dBIC=-55744.2).
+top20,W2_B2_0671,EDF-N,265.087072,67.709126,FOREGROUND_PROJECTION_COLLAPSED_SIE,"Foreground blue galaxy (individual arc z_med=0.36 in front of red galaxy); prior dBIC_SIE_vs_1disk=+611.9, but r2_unlensed=0.8241 > r2_sie=0.8223 and SIE collapsed to tE=0.419""."
+top20,W2_B2_0695,EDF-N,271.814722,64.393654,SAME_REDSHIFT_PAIR_OR_MERGER,Deflector and blue companion lie at matching photometric/NISP redshift (interacting pair or clumpy merger).
+top20,W2_B1_0019,EDF-S,63.1635,-46.460197,FOREGROUND_PROJECTION_AND_2DISK_NULL_REJECTED_BY_BLIND_JUDGE,"Brightest knot z_med=0.20 (88.4% PDF at 0.14-0.23, z90=[0.12,0.68], zero overlap with z_d=1.32); 2 free unlensed disks beat SIE (dBIC=-70,767.3, R2=0.971); no counter-image; rescuing via rel=0.14 NISP z=1.54 requires unphysical sigma_v~796 km/s."
+top20,W2_B2_0742,EDF-S,59.706946,-50.647557,SAME_REDSHIFT_PAIR_OR_MERGER,Deflector and blue companion lie at matching photometric/NISP redshift (interacting pair or clumpy merger).
+top20,W2_B2_0778,EDF-S,60.103362,-49.95891,UNLENSED_DISK_OR_MORPHOLOGY_DEMOTION,"Demoted in visual/photo-z/SIE vetting (zd=1.21, zs=0.37, old_dBIC=None)."
+top20,W2_B1_0064,EDF-N,268.347707,64.278672,SAME_REDSHIFT_PAIR_OR_MERGER,Deflector and blue companion lie at matching photometric/NISP redshift (interacting pair or clumpy merger).
+top20,W2_B1_0026,EDF-N,265.71512,67.550925,FOREGROUND_PROJECTION_AND_DISK_NULL,Bimodal photo-z places blue object in front of red galaxy; unlensed disk beats SIE (dBIC=-443550.7).
+top20,W2_B2_0763,EDF-N,274.158359,66.292659,SAME_REDSHIFT_PAIR_OR_MERGER,Deflector and blue companion lie at matching photometric/NISP redshift (interacting pair or clumpy merger).
+top20,W2_B1_0069,EDF-N,266.658517,65.278545,UNLENSED_DISK_OR_MORPHOLOGY_DEMOTION,"Demoted in visual/photo-z/SIE vetting (zd=1.11, zs=0.32, old_dBIC=None)."
+top20,W2_B2_0836,EDF-N,270.932298,63.769826,UNLENSED_DISK_OR_MORPHOLOGY_DEMOTION,"Demoted in visual/photo-z/SIE vetting (zd=1.07, zs=0.13, old_dBIC=None)."
+top20,W2_A2_0102,EDF-N,263.662407,66.392785,FAINT_QUASAR_FALSE_POSITIVE,EDF-N (r/i bands null in MER); red galaxy / M-dwarf optical-NIR colors and non-QSO or rel=0.0 NISP classification.
+top20,W2_A2_0112,EDF-N,265.95005,65.168719,FAINT_QUASAR_FALSE_POSITIVE,EDF-N (r/i bands null in MER); red galaxy / M-dwarf optical-NIR colors and non-QSO or rel=0.0 NISP classification; comp 1 has high-reliability NISP spe_z_gal=0.9536 (rel=0.689).
+top20,W2_A3_0933,EDF-N,270.281466,68.226632,FAINT_QUASAR_FALSE_POSITIVE,EDF-N (r/i bands null in MER); red galaxy / M-dwarf optical-NIR colors and non-QSO or rel=0.0 NISP classification.
+top20,W2_A2_0087,EDF-N,265.497059,64.077412,FAINT_QUASAR_FALSE_POSITIVE,EDF-N (r/i bands null in MER); red galaxy / M-dwarf optical-NIR colors and non-QSO or rel=0.0 NISP classification.
+top20,W2_A1_0530,EDF-S,63.597844,-45.898218,FAINT_QUASAR_FALSE_POSITIVE_GALAXY,"Live Gaia DR4 re-query confirms 0 sources <3"" (prior 'UNAVAILABLE' HTTP 503 bug fixed); EDF-S colors g-r=0.884, r-i=0.328, NISP spe_cls=galaxy, unreliable spe_z_qso=0.8367 (rel=0.0)."
+top20,W2_A1_0548,EDF-S,61.865782,-49.255469,FAINT_QUASAR_FALSE_POSITIVE,EDF-S; red galaxy / M-dwarf optical-NIR colors and non-QSO or rel=0.0 NISP classification.
+surge8,W2_B2_0678,EDF-N,264.150658,65.110844,SURGE8_UNLENSED_DISK_OR_SAME_Z_KILL,"Unlensed disk strongly beats SIE (dBIC=-1021195.4, r2_unlensed=0.9352 vs r2_sie=0.3977) or morphology/photo-z inconsistent with lensing."
+surge8,W2_B1_0059,EDF-S,53.465301,-29.988421,SURGE8_UNLENSED_DISK_OR_SAME_Z_KILL,"Unlensed disk strongly beats SIE (dBIC=-6696.7, r2_unlensed=0.5994 vs r2_sie=0.5006) or morphology/photo-z inconsistent with lensing."
+surge8,W2_B2_0805,EDF-N,265.885026,68.582846,SURGE8_UNLENSED_DISK_OR_SAME_Z_KILL,"Unlensed disk strongly beats SIE (dBIC=-2434.0, r2_unlensed=0.6418 vs r2_sie=0.5951) or morphology/photo-z inconsistent with lensing."
+surge8,W2_B2_0722,EDF-S,61.063135,-50.106676,SURGE8_UNLENSED_DISK_OR_SAME_Z_KILL,"Unlensed disk strongly beats SIE (dBIC=-12360351.6, r2_unlensed=0.9503 vs r2_sie=0.4384) or morphology/photo-z inconsistent with lensing."
+surge8,W2_B2_0789,EDF-N,275.538472,65.686744,SURGE8_UNLENSED_DISK_OR_SAME_Z_KILL,"Unlensed disk strongly beats SIE (dBIC=-155516.4, r2_unlensed=0.8984 vs r2_sie=0.6511) or morphology/photo-z inconsistent with lensing."
+surge8,W2_B2_0731,EDF-N,274.704605,64.891319,SURGE8_UNLENSED_DISK_OR_SAME_Z_KILL,"Unlensed disk strongly beats SIE (dBIC=-60809.1, r2_unlensed=0.8029 vs r2_sie=0.7506) or morphology/photo-z inconsistent with lensing."
+nisp_gap,W2_B3_0883,EDF-S,61.182963,-45.876373,NISP_ZERO_PIXEL_BLOCK,1804 exact-zero NISP pixels across Y/J/H
+nisp_gap,W2_B3_0879,EDF-N,276.771952,64.937508,NISP_ZERO_PIXEL_BLOCK,2627 exact-zero NISP pixels across Y/J/H
+nisp_gap,W2_B2_0680,EDF-S,58.364866,-46.952169,NISP_ZERO_PIXEL_BLOCK,873 exact-zero NISP pixels across Y/J/H
+nisp_gap,W2_B2_0790,EDF-N,262.450036,65.334425,NISP_ZERO_PIXEL_BLOCK,1568 exact-zero NISP pixels across Y/J/H
+nisp_gap,W2_B2_0655,EDF-S,55.233492,-49.963459,NISP_ZERO_PIXEL_BLOCK,1351 exact-zero NISP pixels across Y/J/H
