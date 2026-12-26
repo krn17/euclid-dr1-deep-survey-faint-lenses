@@ -1,6 +1,6 @@
 # Euclid DR1 Deep Survey Faint Strong-Lens Search (Non-Gaia, Non-ECLIPSE, Non-Q1)
 
-**Author:** Karan Singh ([@krn17](https://github.com/krn17), X: [@kagniea](https://x.com/kagniea)), assisted by Gemini (Helium and Neon)  
+**Author:** Karan Singh ([@krn17](https://github.com/krn17), X: [@kagniea](https://x.com/kagniea))  
 **Date:** December 21, 2026  
 **Data Releases:** ESA Euclid DR1 Deep Survey (`dr1.mer_catalogue_deep_survey`, 1,343 multi-visit stacked tiles across EDF-N, EDF-S, and EDF-F, `0.1"/px` VIS + NISP Y, J, H), ESA Gaia DR4, Legacy Survey DR10, DES DR2, CatWISE2020, NED, and VizieR.
 
